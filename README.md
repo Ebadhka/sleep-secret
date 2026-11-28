@@ -1,3 +1,5 @@
+> 🇷🇺 **Русская сборка:** [README.ru.md](README.ru.md) · [Releases](https://github.com/Ebadhka/sleep-secret/releases)
+
 <div align="center">
 
 # 睡眠录音分析
